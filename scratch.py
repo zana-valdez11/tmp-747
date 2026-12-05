@@ -1,0 +1,2 @@
+# Zana
+print('ok')
